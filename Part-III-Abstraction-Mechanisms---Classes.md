@@ -161,3 +161,17 @@ void user(X x, X∗ px)
 
 #### [static] Members
 A variable that is part of a class, yet is not part of an object of that class, is called a **static** member.
+
+Note that Date{} serves as a notation for the value of Date::default_date.
+
+````
+class Date {
+   int d, m, y;
+   static Date default_date;
+public:
+   Date(int dd =0, int mm =0, int yy =0);
+   // ...
+   static void set_default(int dd, int mm, int yy); // set default_date to Date(dd,mm,yy)
+};
+````
+
