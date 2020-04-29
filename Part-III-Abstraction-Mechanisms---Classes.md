@@ -174,4 +174,25 @@ public:
    static void set_default(int dd, int mm, int yy); // set default_date to Date(dd,mm,yy)
 };
 ````
+#### Member Types
 
+**Types and type aliases can be members of a class.**
+
+````
+template<typename T>
+class Tree {
+    using value_type = T;
+    enum Policy { rb, splay, treeps};
+    class Node {
+       Node* right;
+       Node* left;
+       value_type value;
+     public:
+         void f(Tree*);
+    };
+    Node* top;
+};
+
+````
+* A _member class_ (often called a nested class) can refer to types and _static_ members of its enclosing class. 
+* A nested class has access to members of its enclosing class, even to private members
