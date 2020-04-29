@@ -192,7 +192,23 @@ class Tree {
     };
     Node* top;
 };
+template<typename T>
+void Tree<T>::Node::f(Tree<T>* p) // Declare the template
+{
+    top = right;
+    value_typ v = p->Node->lelf;
+}
 
 ````
 * A _member class_ (often called a nested class) can refer to types and _static_ members of its enclosing class. 
 * A nested class has access to members of its enclosing class, even to private members
+
+# 16.3 Concrete Classes
+A class is called _concrete_ if its representation is part of its definition. This distinguishes it from abstract classes which provide an interface to a variety of implementations
+
+**TODO: Read again**
+
+## Helper Functions
+
+## The Significance of Concrete Classes
+* to emphasize their similarity to built-in types such as int and char.
